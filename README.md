@@ -87,4 +87,4 @@ pip install torch torchvision matplotlib captum pytorch-grad-cam
 ## 👨‍💻 Author
 
 Developed as part of **Adversarial Robustness & Explainability Study**
-on CIFAR-10 dataset using PyTorch.
+on CIFAR-10 dataset using PyTorch by Muhammad Asad.
